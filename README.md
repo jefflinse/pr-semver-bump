@@ -38,7 +38,7 @@ jobs:
     name: Validate Release Label and Notes
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: jefflinse/pr-semver-bump@v1
         name: Validate Pull Request Metadata
         with:
@@ -59,7 +59,7 @@ jobs:
     name: Bump and Tag Version
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: jefflinse/pr-semver-bump@v1
         name: Bump and Tag Version
         with:
@@ -219,7 +219,7 @@ jobs:
     name: Validate Release Label and Notes
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: jefflinse/pr-semver-bump@v1
         name: Validate Pull Request Metadata
         with:
@@ -254,7 +254,7 @@ jobs:
     name: Bump and Tag Version
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: jefflinse/pr-semver-bump@v1
         name: Bump and Tag Version
         with:

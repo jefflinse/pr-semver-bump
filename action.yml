@@ -71,5 +71,5 @@ outputs:
   bump-summary:
     description: A JSON object containing all of the above outputs, suitable for downstream fromJSON()
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'

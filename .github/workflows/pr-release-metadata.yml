@@ -11,7 +11,7 @@ jobs:
     # release metadata; we apply the right label automatically via dependabot.yml.
     if: github.actor != 'dependabot[bot]'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ./
         name: Validate PR metadata
         with:
