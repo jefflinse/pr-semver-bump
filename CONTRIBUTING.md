@@ -45,8 +45,11 @@ Every PR must be labeled with exactly one of:
 which case label it `no release`. Merging a `no release` PR cuts no version.
 
 PRs that don't have an appropriate label will fail the validation workflow.
-The exception is dependabot PRs, which are auto-labeled and exempt from the
-validate check.
+The exception is Dependabot PRs, which are exempt from the validate check and
+are labeled `no release` via `.github/dependabot.yml`. That fits dev-only
+updates. An update to a runtime dependency changes `dist/`: rebuild it, push
+the result to the PR, and relabel it `patch release` with release notes so the
+fix ships.
 
 ## Releases
 

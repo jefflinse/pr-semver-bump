@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Security updates only: a limit of 0 disables version-update PRs, while
+  # security-update PRs still pick up the labels below.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    labels:
+      - dependencies
+      - no release
