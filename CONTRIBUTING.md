@@ -55,8 +55,8 @@ fix ships.
 
 Releases are fully automated:
 
-1. PR is merged to `master`.
-2. The `Master CI` workflow runs unit tests.
+1. PR is merged to `main`.
+2. The `Main CI` workflow runs unit tests.
 3. The action bumps the version (using the PR's label) and creates an
    annotated tag (e.g. `v1.7.5`).
 4. A GitHub Release is created from the tag's release notes.
