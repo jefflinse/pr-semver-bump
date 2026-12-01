@@ -1,10 +1,10 @@
 # pr-semver-bump
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/jefflinse/pr-semver-bump/master-ci.yml?branch=master)](https://github.com/jefflinse/pr-semver-bump/actions/workflows/master-ci.yml?query=branch%3Amaster)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/jefflinse/pr-semver-bump/main-ci.yml?branch=main)](https://github.com/jefflinse/pr-semver-bump/actions/workflows/main-ci.yml?query=branch%3Amain)
 [![CodeQL](https://github.com/jefflinse/pr-semver-bump/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/jefflinse/pr-semver-bump/actions/workflows/github-code-scanning/codeql)
 [![Newest Release (semver)](https://img.shields.io/github/v/release/jefflinse/pr-semver-bump?sort=semver)](https://github.com/jefflinse/pr-semver-bump/releases)
 [![Newest Tag (semver)](https://img.shields.io/github/v/tag/jefflinse/pr-semver-bump)](https://github.com/jefflinse/pr-semver-bump/tags)
-[![License](https://img.shields.io/github/license/jefflinse/pr-semver-bump)](https://github.com/jefflinse/pr-semver-bump/blob/master/LICENSE)
+[![License](https://img.shields.io/github/license/jefflinse/pr-semver-bump)](https://github.com/jefflinse/pr-semver-bump/blob/main/LICENSE)
 
 A GitHub Action to bump and tag a new [semantic version](https://semver.org) when a pull request is merged.
 

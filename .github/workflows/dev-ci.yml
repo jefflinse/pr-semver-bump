@@ -2,7 +2,7 @@ name: Dev CI
 on:
   push:
     branches-ignore:
-      - master
+      - main
 
 permissions:
   contents: read
