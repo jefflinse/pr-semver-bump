@@ -40,6 +40,8 @@ jobs:
           require-release-notes: true
           release-notes-prefix: '### RELEASE NOTES'
           with-v: true
+          noop-labels: |
+            no release
 
   publish-release:
     name: Publish GitHub Release and advance v1

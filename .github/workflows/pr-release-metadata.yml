@@ -3,6 +3,10 @@ on:
   pull_request:
     types: [labeled, unlabeled, opened, edited, reopened, synchronize, ready_for_review]
 
+permissions:
+  contents: read
+  pull-requests: read
+
 jobs:
   validate:
     name: Validate Release Label and Notes
@@ -20,3 +24,5 @@ jobs:
           require-release-notes: true
           release-notes-prefix: '### RELEASE NOTES'
           with-v: true
+          noop-labels: |
+            no release
