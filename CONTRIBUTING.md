@@ -41,8 +41,8 @@ Every PR must be labeled with exactly one of:
 - `minor release` — new functionality, backward-compatible
 - `patch release` — bug fixes, backward-compatible
 
-…unless it's a documentation-only or other non-release change, in which case
-add a no-op label that matches one configured in the workflow.
+…unless it's a documentation-only, CI-only, or other non-release change, in
+which case label it `no release`. Merging a `no release` PR cuts no version.
 
 PRs that don't have an appropriate label will fail the validation workflow.
 The exception is dependabot PRs, which are auto-labeled and exempt from the

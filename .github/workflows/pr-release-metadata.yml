@@ -24,3 +24,5 @@ jobs:
           require-release-notes: true
           release-notes-prefix: '### RELEASE NOTES'
           with-v: true
+          noop-labels: |
+            no release
