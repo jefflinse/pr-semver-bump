@@ -34,7 +34,7 @@
   "dependencies": {
     "@actions/core": "^1.11.1",
     "@actions/github": "^6.0.0",
-    "semver": "^7.3.5"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@vercel/ncc": "^0.34.0",
